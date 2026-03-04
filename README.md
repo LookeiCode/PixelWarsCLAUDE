@@ -25,10 +25,10 @@ I want to make this editable later but that will be an entirely complex thing in
 You can save a screenshot of your battlefield which you can load again and play later. It prompts you "name your battle" and you put it into a selected battlefield folder.
 
 ## GAMEPLAY:
-Total war - you draw two walled castles with a king inside. Set up the ahbttlefield how you'd like with brricades, ruins, landscape stuff like mountains forests, streams etc. Each army fights trying to break down the walls and kill the king. One the king iiiiiiis killed a nova gets sent out across the battlefield killing anything relateds to that kingdom such as troops, civillans, and buildings.
+Total war - you draw two walled castles with a king inside. Set up the battlefield how you'd like with barricades, ruins, landscape stuff like mountains forests, streams etc. Each army fights trying to break down the walls and kill the king. One the king is killed a nova gets sent out across the battlefield killing anything related to that kingdom such as troops, civilians, and buildings.
 
 ## SCALE:
-You can make battles small and very close up, or large scale where pixels are, well, pixels. The close up ones you can see the pixels bigger. Potentially even seeing pieces of pixels (pixels are made of smaller pixels in small scale abttles, light phyics can apply) flying off during fights when clashing with swords and what not. On a bigger scale the pixels "pop" in a bloody mist if killed or some other effect that you can give. Maybe yellow sparks to signify clashing swords meaning no one died from that clash but soldiers made contact.
+You can make battles small and very close up, or large scale where pixels are, well, pixels. The close up ones you can see the pixels bigger. Potentially even seeing pieces of pixels (pixels are made of smaller pixels in small scale battles, light physics can apply) flying off during fights when clashing with swords and what not. On a bigger scale the pixels "pop" in a bloody mist if killed or some other effect that you can give. Maybe yellow sparks to signify clashing swords meaning no one died from that clash but soldiers made contact.
 
 We can do small scale, medium scale, large scale battles.
 
@@ -45,7 +45,7 @@ A worker touches a wood wall, worker upgrades wood wall, this makes a new elemen
 
 **Upgrade Process**
 
-Each building has progress bar and an upgrade goal. Some Require 10 ingots of a certain or, or maybe 5 ingots and 10 wood, or maybe just all stone, or maybe some of each. It depends on the building and tier. Once a building hits it's upgrade goal/threshhold it will evolve to the next tier and have some sort of visual indication. Most buildings have 4 tiers and their visual indications are a border color.
+Each building has progress bar and an upgrade goal. Some Require 10 ingots of a certain or, or maybe 5 ingots and 10 wood, or maybe just all stone, or maybe some of each. It depends on the building and tier. Once a building hits it's upgrade goal/threshold it will evolve to the next tier and have some sort of visual indication. Most buildings have 4 tiers and their visual indications are a border color.
 
 **Building Information (on hover)**
 
@@ -60,7 +60,7 @@ Building upgrades will be explained in the building section.
 
 **Setting Priotity**
 
-If you manually want to itneract with the war simluation you can hgover over a job building, click it and it will pop up two buttons - Green for top priority (upgraders will work on upgrading that building immediately if resources are avaialble) and then Red for set to last in the priority queue.
+If you manually want to interact with the war simulation you can hover over a job building, click it and it will pop up two buttons - Green for top priority (upgraders will work on upgrading that building immediately if resources are available) and then Red for set to last in the priority queue.
 
 ## JOBS/JOB BUILDINGS:
 Somewhat explained in UPGRADES above.
