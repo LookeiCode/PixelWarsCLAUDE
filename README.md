@@ -58,7 +58,7 @@ No border is tier 0, Iron (dark grey) is tier 1, Silver (silver) is tier 2, gols
 
 Building upgrades will be explained in the building section.
 
-**Setting Priotity**
+**Setting Priority**
 
 If you manually want to interact with the war simulation you can hover over a job building, click it and it will pop up two buttons - Green for top priority (upgraders will work on upgrading that building immediately if resources are available) and then Red for set to last in the priority queue.
 
@@ -69,7 +69,9 @@ Some civilians have jobs like miner, woodcutter, stonemason, blacksmith, guard, 
 
 Civilians have a chance to turn into a worker when touching a job building.
 
-**Miner** - 
+The jobs below are for humanoid factions (humans, elves, dwarves). Horde, Undead, and Insectoid get their own unique workers based on their different civilization and society.
+
+**Miner**
 - Description: Mines produce multiple ores. You start with stone, then you can get iron, then can get silver, then gold, then obsidian. Mines need to be upgraded to dig dipper and produce rarer ores. 
 - Job Building: Mineshaft
 - Population: Start 10. +5 per tier.
@@ -106,8 +108,7 @@ Civilians have a chance to turn into a worker when touching a job building.
 - Role: Produces ingots used for upgrading. Organizers pick up ingots stored at the Smithy upon creation then store them in a store house. Upgarders will then take them and use them for upgrading where needed,
 - Mechanic: Ingots produce instantly when given an ore.
 
-
-**Stonemason** - civilian that touches a quarry. They just gather stone which is primarily used for wall upgrades and defenses.
+**Stonemason**
 
 - Description: They just gather stone.
 - Job Building: Quarry
@@ -117,65 +118,66 @@ Civilians have a chance to turn into a worker when touching a job building.
 - Upgrade Tiers: 
 - Role: Stone is gathered by organizers and put into storehouses until needed for upgrades. Then upgraders collect them and drop them off to where they are needed for upgrades.
 
-Population: 1 tier with 10 workers.
+**Organizer** 
 
-**Organizer** - civilian that touches a storehouse. Literally has 1 job which is to go to quarries, mines, and lumbermills and brink the resources back to the storehouse. Sometimes delivers to battlefield storehouses.
+- Description: Literally has 1 job which is to go to quarries, mines, and lumber mills and bring the resources back to the storehouse. Sometimes delivers to battlefield storehouses depending on storehouse priority setting.
+- Job Building: Storehouse
+- Population: 10
+- Upgrade: YES
+- Upgrade Effect: Storehouses can store +10 more wood and +10 more stone and +5 of every ingot type per tier.
+- Upgrade Tiers: 4
+    - 5 wood 5 stone 2 iron ingot
+    - 5 wood 5 stone 2 iron ingot 2 silver ingot
+    - 10 wood 10 stone 2 iron ingot 2 silver ingot 2 gold ingot
+    - 10 wood 10 stone 2 iron ingot 2 silver ingot 2 gold ingot 2 obsidian ingot
+- Role: Organizes the resources of the kingdom neatly in storehouses so upgraders can then use them to upgrade buildings, walls, defenses, turrets, etc.
 
-- Description: 
-- Job Building: 
-- Population: 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
+**Upgrader**
 
-Population: 1 tier with 10 workers
+- Description: Gathers resources from the storehouse and applies them to whatever needs upgrading.
+- Job Building: Toolshed
+- Population: 5. +2 per tier.
+- Upgrade: YES
+- Upgrade Effect: Upgraders can carry more resources - +3 resources carried per tier.
+- Upgrade Tiers: 4
+    - 10 wood 1 iron ingot 1 silver ingot
+    - 20 wood 2 iron ingot 2 silver ingot
+    - 30 wood 3 iron ingot 3 silver ingot 1 gold ingot
+    - 50 wood 5 iron ingot 5 silver ingot 2 gold ingot 1 obsidian ingot
+- Role: The worker that keeps the entire kingdom competitive at war. They upgrade job buildings, walls/gates, and turret.
 
-**Upgrader** - civilian that touches a toolshed. Gathers resources like ingots from blacksmith, or resources from the storehouse and applies them to whatever needs upgrading
+**Combat Builder**
 
-- Description: 
-- Job Building: 
-- Population: 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
+- Description: The only worker that goes out on the battlefield besides organizers to deliver resources. The backbone of how the game progresses. Builds outposts and lays down defenses like barricades, traps, watchtowers, outposts, and other battlefield buildings. Most civilians are reluctant to do this job so its rare for one to produce so it takes a little bit for one to take it.
+- Job Building: Gatehouse
+- Population: 2
+- Upgrade: NO
+- Upgrade Effect: NO
+- Upgrade Tiers: 1
+- Role: Keeps the game going and gets units on the battlefield.
 
-Population: 
-
-**Combat Builder** - civilian that touches a gate. The only worker that goes out on the the battlefield besides organizers to deliver resources. The backbone of how the game progresses. Builds outposts and lays down defenses like walls, traps, watchtowers etc. Most civilians are reluctant to do this job so its rare for one to produce so it takes a little bit for one to take it.
-
-
-- Description: 
-- Job Building: 
-- Population: 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
-
-Population: 1 tier 2 workers (so 2 per gate)
-
-- they VERY rarely produce a builder hut which produces more builders (only 1 per hut).
+EXTRA MECHANICS:
+- they VERY rarely produce a builder hut which produces more combat builders (only 3 per hut).
 - they produce 1 battlefield storehouse per builder for a maximum of only 5 total on the field (per faction)
-- they produce watch towers hat when touched by archers can be manned and fire arrows  in random directions
+- they produce watch towers that when touched by archers can be manned and fire arrows  in random directions
 - they produce barracks which spawn normal soldiers
-- they produce stables that produce calvary
+- they produce archer huts that spawn archers
+- they produce stables that spawns calvary
+- they produce an elite barrack that spawns elite units
+- they produce workshops that spawn catapults and trebuchet
+- they can build a hero hall - only a maximum of 1 hero hall per faction is allowed on the battlefield.
 - they lay down random barricades and spike traps that kill enemies
 
-They can upgrade each building using resources from the battlefield storehouses. 
+SPAWN MECHANICS:
+Every time they move they have a chance to spawn any of the above battlefield buildings or defenses. The chance for something to spawn depends on that buildings individual probability.
+
+UPGRADING BUILDINGS:
+They can upgrade each building using resources from the battlefield storehouses.
+
+Combat Builders are special. They don't need to transport resources like upgraders do. They magically transfer them. Combat builders passively build things, but when they touch battle buildings or defenses they have a chance to upgrade that building.
+
+If they die with resources those resources go back to the storehouse. If the storehouse is destroyed it goes to the next one. If all are destroyed the resources go to the city storehouse.
+
 (see BUILDING UPGRADE SECTION)
 
 **Guard** - civilian that touches a guard house. Fights off invaders.
@@ -183,23 +185,20 @@ Can be upgraded 5 tiers. Using wood, stone and ingots.
 
 Population: Starts with 10 units and each upgrade adds 10 more available spots.
 
-- Description: 
-- Job Building: 
+- Description: Fights off invaders. Soldier for within the walls.
+- Job Building: Guard House
 - Population: 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
+- Upgrade: YES
+- Upgrade Effect: Higher HP + more damage + armor at tier 4 
+- Upgrade Tiers: 4
+    - 5 wood 5 iron ingots
+    - 10 wood 5 silver ingots
+    - 15 wood 5 gold ingots
+    - 20 wood 10 iron ingots 10 silver ingots 10 gold ingots 5 obsidian ingots
+- Role: Protects the inner city from outside invaders during sieges.
+- Mechanic: Has a very small chance when creating new guards at tier 4 to create and "Elite Guard" with a gold border around their pixel and has x2 every stat (HP, damage, armor). Very rare spawn.
 
-
-Upgrading works like this. Each building or mine, etc has a bar. Say that bar represents total amount of silver ingots and it needs 10. Whenever a upgrader drops off a silver ingot to that building the little progress bar moves up and says "* silver bars needed" or something
-
-
-## POPULATION:
+## CIVILIAN POPULATION:
 Civilians make up cities. Sometimes civilians build houses which then provide more civilians, until they consume an entire piece of land. Civilians are only allowed to roam on a special piece of land and houses are only allowed to be built on it too, to prevent civs moving on to the battlefield outside the city walls. When civilians touch job buildings, like mines, blacksmith, lumbermill, quarry, etc, they have a chance of taking on that job and becoming a worker. Their color changes to reflect that.
 
 Each faction has their own set of colors to represent which unit/pixel is which. Red might be a targaryen factions civilian where white may be a starks civilian color (i made a game of thrones inspired wxsand mod).
