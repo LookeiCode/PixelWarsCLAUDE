@@ -1,0 +1,282 @@
+## EXPLANATION:
+A Pixel/falling sand style game inspired by the classic, falling sand game. More specifically WxSand that i spent fun times creating mods for. I want to make those mods into real full games and fully realize them.
+
+It should not be too heavy. There's no crazy graphics involved, only pixels ona  screen. Some may have slight little additions (some pixels may have a shield or sword, or others have armor etc) but mostly just pixels.
+
+You set up scenarios then let it play out automatically, come back hours or days later and see how it turned out like a simulation. Or directly draw into the live battle and manipulate it like a god if you want to.
+
+I want to call it  Pixel Wars
+
+
+## QUESTION TO YOU:
+WxSand launches like a program. Maybe I can do the same for now and if i want to port to steam or other platforms i can do that later. Again its a pixel based game so shouldn't be too crazy.
+
+What do you suggest I do to make this?
+
+## FEATURES + MOD MAKER:
+
+The game starts paused in draw mode, then when ready you hit play everything activates (all the elements and their behaviors)
+
+Drawable landscapes. You start with a black canvas on the left. On the right side of the screen is a panel with elements. You can resize the canvas if you want. In the right panel you have land elements (woods, grass/plains, stone, mountain, sea, river, lava, etc), you have buildings (like walls, gates, castle, watchtower, cannon tower, etc), you can have defenses like barricades, spiked walls, etc, you can have misc elements like bombs, cannonballs, fireballs, etc just random stuff. Then lastly you have your army which can be calvary, swordsman, spearman, cannoneer, archer, etc.
+
+I want to make this editable later but that will be an entirely complex thing in itself. Make your own custom landscapes, troops, buildings, vehicles, behaviors, reactions, custom health, damage, armor, etc. Anything in the right panel can be edited entirely in an editor to effectively make your own game but use the core of Pixel Wars almost like a mini engine (not really an engine obviously, but its a feature that acts like an in game mod maker)
+
+## SAVING:
+You can save a screenshot of your battlefield which you can load again and play later. It prompts you "name your battle" and you put it into a selected battlefield folder.
+
+## GAMEPLAY:
+Total war - you draw two walled castles with a king inside. Set up the ahbttlefield how you'd like with brricades, ruins, landscape stuff like mountains forests, streams etc. Each army fights trying to break down the walls and kill the king. One the king iiiiiiis killed a nova gets sent out across the battlefield killing anything relateds to that kingdom such as troops, civillans, and buildings.
+
+## SCALE:
+You can make battles small and very close up, or large scale where pixels are, well, pixels. The close up ones you can see the pixels bigger. Potentially even seeing pieces of pixels (pixels are made of smaller pixels in small scale abttles, light phyics can apply) flying off during fights when clashing with swords and what not. On a bigger scale the pixels "pop" in a bloody mist if killed or some other effect that you can give. Maybe yellow sparks to signify clashing swords meaning no one died from that clash but soldiers made contact.
+
+We can do small scale, medium scale, large scale battles.
+
+## UPGRADES:
+Factions will have civilians who become workers by touching a job building. Job buildings only allow a certain amount to work for it known as "Population." Some buildings, all turrets, all walls can be upgraded. Visually they change when upgraded. Usually by color or some decoration. But while it upgrades you can see it actively changing color live from the point of contact the worker upgraded it from until the color (from the upgraded version) fully consumes the old version. 
+
+**Upgrade visual explanation**
+
+Say a wall is wood, and it's brown, but then it upgrades to stone, grey, it looks like the new color, grey is washing over/consuming the old wall/color. This is how it functions in WxSand. When one element turns into another. It isn't instant it happens like a chemical reaction.
+
+Here's how to think about it from WxSand (but it doesn't have to be this way if a cleaner more optimized way exists)
+
+A worker touches a wood wall, worker upgrades wood wall, this makes a new element called "wood-to-stone" and it literally just consumes wood and then leaves stone in its place as it moves along like a wave; so it would be like wood-to-stone touches wood, creates new elements stonedecay then after a few seconds stonedecay turns into the actual stone. And this is the whole upgrade process in WxSand its like an entire reaction. Thats why you can visually see it happening.
+
+**Upgrade Process**
+
+Each building has progress bar and an upgrade goal. Some Require 10 ingots of a certain or, or maybe 5 ingots and 10 wood, or maybe just all stone, or maybe some of each. It depends on the building and tier. Once a building hits it's upgrade goal/threshhold it will evolve to the next tier and have some sort of visual indication. Most buildings have 4 tiers and their visual indications are a border color.
+
+**Building Information (on hover)**
+
+Also, when hovering over the building it will show the progress bar, and the resources need indicated by a sprite of the resource and a nubmer showing the remaining amount needed.
+
+When you hover over it it will also display a little text saying "Upgrader 5 (name) is coming" if an upgrader is currently working on upgrading that building.
+
+**Tiers & Visual Indication**
+No border is tier 0, Iron (dark grey) is tier 1, Silver (silver) is tier 2, gols (gold) is tier 3, and obsidian (black with gold specs) is tier 4.
+
+Building upgrades will be explained in the building section.
+
+**Setting Priotity**
+
+If you manually want to itneract with the war simluation you can hgover over a job building, click it and it will pop up two buttons - Green for top priority (upgraders will work on upgrading that building immediately if resources are avaialble) and then Red for set to last in the priority queue.
+
+## JOBS/JOB BUILDINGS:
+Somewhat explained in UPGRADES above.
+
+Some civilians have jobs like miner, woodcutter, stonemason, blacksmith, guard, organzier, upgrader, and combat builder.
+
+Civilians have a chance to turn into a worker when touching a job building.
+
+**Miner** - 
+- Description: Mines produce multiple ores. You start with stone, then you can get iron, then can get silver, then gold, then obsidian. Mines need to be upgraded to dig dipper and produce rarer ores. 
+- Job Building: Mineshaft
+- Population: Start 10. +5 per tier.
+- Upgrade: YES
+- Upgrade Effect: Miners have a small chance to get an ore 1 tier above which is what is often needed to upgrade to that next tier. Once at a higher tier its easier to get the previous tier so for example a silver pickaxe mine gathers iron faster and sometimes rarely, gold, etc.
+- Upgrade Tiers: 4
+    - 1 = 5 wood 10 iron ingots
+    - 2 = 15 wood 10 silver ingots
+    - 3 = 30 wood 10 gold ingots
+    - 4 = 50 wood 10 obsidian ingots
+- Role: Ore is gathered by organizers and given to blacksmiths, blacksmiths produce ingots and then upgraders collect them and drop them off to where they are needed for upgrades.
+
+**Woodcutter** 
+- Description: Nothing fancy here just gathers wood. Can have their axes upgraded like miners. Iron to silver to gold, then obsidian. This just determines the gather rate.
+- Job Building: Lumber mill
+- Population: Starts with 10. +5 per tier.
+- Upgrade: YES
+- Upgrade Effect: Just determines gather rate. The higher the tier the faster workers gather wood.
+- Upgrade Tiers: 4
+    - 1 = 5 stone 5 wood 2 iron ingot
+    - 2 = 5 stone 10 wood 2 silver ingot
+    - 3 = 10 stone 15 wood 3 gold ingot
+    - 4 = 20 stone 20 wood 5 obsidian ingot
+- Role: Wood is gathered by organizers and put into storehouses until needed for upgrades. Then upgraders collect them and drop them off to where they are needed for upgrades.
+
+**Blacksmith** 
+
+- Description: Just uses ores to produce ingots for metal based upgrades.
+- Job Building: Smithy
+- Population: 1
+- Upgrade: NO
+- Upgrade Effect: NO
+- Upgrade Tiers: 1
+- Role: Produces ingots used for upgrading. Organizers pick up ingots stored at the Smithy upon creation then store them in a store house. Upgarders will then take them and use them for upgrading where needed,
+- Mechanic: Ingots produce instantly when given an ore.
+
+
+**Stonemason** - civilian that touches a quarry. They just gather stone which is primarily used for wall upgrades and defenses.
+
+- Description: They just gather stone.
+- Job Building: Quarry
+- Population: 10
+- Upgrade: NO
+- Upgrade Effect: NO 
+- Upgrade Tiers: 
+- Role: Stone is gathered by organizers and put into storehouses until needed for upgrades. Then upgraders collect them and drop them off to where they are needed for upgrades.
+
+Population: 1 tier with 10 workers.
+
+**Organizer** - civilian that touches a storehouse. Literally has 1 job which is to go to quarries, mines, and lumbermills and brink the resources back to the storehouse. Sometimes delivers to battlefield storehouses.
+
+- Description: 
+- Job Building: 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+
+Population: 1 tier with 10 workers
+
+**Upgrader** - civilian that touches a toolshed. Gathers resources like ingots from blacksmith, or resources from the storehouse and applies them to whatever needs upgrading
+
+- Description: 
+- Job Building: 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+
+Population: 
+
+**Combat Builder** - civilian that touches a gate. The only worker that goes out on the the battlefield besides organizers to deliver resources. The backbone of how the game progresses. Builds outposts and lays down defenses like walls, traps, watchtowers etc. Most civilians are reluctant to do this job so its rare for one to produce so it takes a little bit for one to take it.
+
+
+- Description: 
+- Job Building: 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+
+Population: 1 tier 2 workers (so 2 per gate)
+
+- they VERY rarely produce a builder hut which produces more builders (only 1 per hut).
+- they produce 1 battlefield storehouse per builder for a maximum of only 5 total on the field (per faction)
+- they produce watch towers hat when touched by archers can be manned and fire arrows  in random directions
+- they produce barracks which spawn normal soldiers
+- they produce stables that produce calvary
+- they lay down random barricades and spike traps that kill enemies
+
+They can upgrade each building using resources from the battlefield storehouses. 
+(see BUILDING UPGRADE SECTION)
+
+**Guard** - civilian that touches a guard house. Fights off invaders.
+Can be upgraded 5 tiers. Using wood, stone and ingots. 
+
+Population: Starts with 10 units and each upgrade adds 10 more available spots.
+
+- Description: 
+- Job Building: 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+
+
+Upgrading works like this. Each building or mine, etc has a bar. Say that bar represents total amount of silver ingots and it needs 10. Whenever a upgrader drops off a silver ingot to that building the little progress bar moves up and says "* silver bars needed" or something
+
+
+## POPULATION:
+Civilians make up cities. Sometimes civilians build houses which then provide more civilians, until they consume an entire piece of land. Civilians are only allowed to roam on a special piece of land and houses are only allowed to be built on it too, to prevent civs moving on to the battlefield outside the city walls. When civilians touch job buildings, like mines, blacksmith, lumbermill, quarry, etc, they have a chance of taking on that job and becoming a worker. Their color changes to reflect that.
+
+Each faction has their own set of colors to represent which unit/pixel is which. Red might be a targaryen factions civilian where white may be a starks civilian color (i made a game of thrones inspired wxsand mod).
+
+
+## BUILDING BEHAVIOR
+
+
+## BUILDING UPGRADES
+
+
+## WALLS
+
+
+## SIEGES
+
+
+## LANDSCAPE
+
+
+## HERO:
+
+
+## HERO CUSTOMIZATION + RPG/ARMOR/WEAPON UPGRADES
+
+
+## COMBAT:
+
+
+## FACTIONS:
+
+Each faction is diferent and has unique troops thbat distinguish them. They also have one significant stgrenth that makes them stand apart.
+Also in the side panel you can select which factions to add ti the battle and also assign them a team number. For example if elvesd and humans are team 1 then they cant harm eachother but hurt any other team that isnt 1 similar to an RTS. You also click the factions name to open up their element panel and click it again to minimize it.
+
+**Humans**
+ - Subfaction = Targs
+ - Subfaction = Northern
+
+**Targs** - 
+
+Special weapon:
+Vehicle:
+Siege Vehicle:
+
+**Northern** -
+
+Special weapon:
+Vehicle:
+Siege Vehicle:
+
+**Elves**
+
+Special weapon:
+Vehicle:
+Siege Vehicle:
+ 
+**Dwarves** - Strong and can take a beating. Lives in stone or the mountains. Hard to penetrate their kingdom or bases. Produces Golems of various sizes. Small, giant, and behemoth. They also have a strong calvary and produce multi-shot cannons that pepper armies with cannonballs.
+
+Special weapon: Mega turret. They rarely produce BFC (big fucking cannon) that can blast a huge chunk out of a wall if it hits. Otherwise the cannonball has a life bar and each life it kills consumes 1 life until done. BFC is rare to be amde and needs certain conditions to be made and the cannonball requires resources so is rarely firedd. It is directional and stationary like a huge turret. 3 can eb active on the field at a time.
+Vehicle:
+Siege Vehicle:
+
+**Horde** - A collection of Orcs, Trolls, Ogres and Goblins. Orcs are a strong unit that can take on many normal soldiers. Some orcs are frenzied which means they roam and can take one more than the average orc typically, the other normal orc is directional. Trolls are great directional archers. Ogres are mindless brutes that smash through buildings and take on many units but are rare to be produced so only few in numbers often exist on the battlefield. Goblins produce at a rapid pace and when they kill a soldier they have a chance to scavenge a resource  (wood, stone, ingot) and run it back to a battlefield storehouse.
+
+Special weapon:
+Vehicle:
+Siege Vehicle:
+
+**Insectoid** - Breeds rapidly with disposable units. Overwhelms the enemies with numbers. Many weak grunt type enemies with a few heavy armored enemies. They can have directional attacks and climb walls. They form "Swarms" which is a form of building that their grunts add to. Once a certain nubmer of grunts hits the threshhopld the swarm is unleashed in a massive directional devastating attack. Weak alone but strong in clustered numbers.
+
+Special weapon:
+Vehicle:
+Siege Vehicle:
+
+**Undead** - Spreads rapidly with disposable units. Overwhelms the enemies with numbers. Revies dead enemies to join their ranks. Spreads like a plague. Able to use mostly all units in the game but as a zombified version. However they roam aimlessly relying on luck to clash their targets.
+
+
+Special weapon:
+Vehicle:
+Siege Vehicle:
