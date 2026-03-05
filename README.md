@@ -204,8 +204,278 @@ Civilians make up cities. Sometimes civilians build houses which then provide mo
 Each faction has their own set of colors to represent which unit/pixel is which. Red might be a targaryen factions civilian where white may be a starks civilian color (i made a game of thrones inspired wxsand mod).
 
 
-## BUILDING BEHAVIOR
+## BUILDINGS + BEHAVIOR
 
+Job buildings were mostly covered in the job/job building section.
+
+Buildings often have some mechanic. Meaning they function different than "drawn" buildings such as a castle, castle walls, city walls, etc. The buildings in this section are buildings that are interacted with or do something like spawn things. Often these are just battlefield buildings.
+
+Buildings vary between factions. Humanoid buildings (human, elf, dwarf) are similar in function though some may have different names and some may even have their own unique buildings. Non humanoid (horde, insectoid, undead) often have entirely different mechanics, buildings (including job), and behaviors.
+
+**HUMANOID JOB BUILDINGS**
+
+**GENERAL**
+Hero Hall - Spawns heroes
+Outpost - Spawns combat builders
+Battlefield Storehouse - Stores resources for battlefield building upgrades.
+
+## HUMANOID
+
+Human
+
+Barracks
+
+- Description: 
+- Unit(s): Swordsman + Spearman (has 50% chance to spawn either)
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+- Spawn Rate:
+
+Elite Barracks
+
+- Description: 
+- Unit(s): 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+- Spawn Rate: 
+
+Stables
+
+- Description: 
+- Unit(s): 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+- Spawn Rate: 
+
+Archer Hut
+
+- Description: 
+- Unit(s): 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+- Spawn Rate: 
+
+Workshop
+
+- Description: 
+- Unit(s): 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+- Spawn Rate: 
+
+Elf
+
+Elven Barracks
+
+- Description: 
+- Unit(s): 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+- Spawn Rate: 
+
+Druid Hall
+
+- Description: 
+- Unit(s): 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+- Spawn Rate: 
+
+Elite Archer Hut
+
+- Description: 
+- Unit(s): 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+- Spawn Rate: 
+
+Glaive Workshop
+
+- Description: 
+- Unit(s): 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+- Spawn Rate: 
+
+Special: Ent Grove
+
+- Description: 
+- Unit(s): 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+- Spawn Rate: 
+
+Dwarf
+
+Dwarven Barracks
+
+- Description: 
+- Unit(s): 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+- Spawn Rate: 
+
+Dwarven Hammer Hall
+
+- Description: 
+- Unit(s): 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+- Spawn Rate: 
+
+Musket Hut
+
+- Description: 
+- Unit(s): 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+- Spawn Rate: 
+
+Hog Rider Stable
+
+- Description: 
+- Unit(s): 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+- Spawn Rate: 
+
+Cannon Workshop
+
+- Description: 
+- Unit(s): 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+- Spawn Rate: 
+
+Special: Golem Lab
+
+- Description: 
+- Unit(s): 
+- Population: 
+- Upgrade: 
+- Upgrade Effect: 
+- Upgrade Tiers: 
+    - 
+    - 
+    - 
+    - 
+- Role: 
+- Spawn Rate: 
+
+**NON-HUMANOID**
+
+Horde
+
+Insectoid
+
+Undead
+
+**NON-HUMANOID JOB BUILDINGS**
 
 ## BUILDING UPGRADES
 
