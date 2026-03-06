@@ -221,28 +221,89 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
 
 ## HUMANOID
 
-Human
+**Human**
 
-Barracks
+**Barracks**
 
-- Description: 
+- Description: Basic soldier for the human armies.
+- Color: White
+- Type: Battlefield building
 - Unit(s): Swordsman + Spearman (has 50% chance to spawn either)
-- Population: 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
-- Spawn Rate:
+- Upgrade: NO
+- Upgrade Effect: NO
+- Role: Cannon fodder. Adds massive numbers to the field.
+- Spawn Rate: 60% chance to spawn every 2 seconds.
+- Combat Builder Build Chance: 35% every 5 seconds
 
-Elite Barracks
+**Elite Barracks**
+
+- Description: Spawns knights in heavy armor.
+- Color: Grey
+- Type: Battlefield building
+- Unit(s): Knights
+- Upgrade: NO
+- Upgrade Effect: NO
+- Role: Turn the tides and hold the line.
+- Spawn Rate: 10% chance every 2 seconds.
+- Special mechanic: They have +3 armor. If they touch an elite barrack all their lost armor is restored.
+- Combat Builder Build Chance: 1% every 5 seconds
+
+**Stables**
+
+- Description: Directional units with soldiers mounted on horseback.
+- Color: Light Brown
+- Type: Battlefield building
+- Unit(s): Calvary
+- Population: 
+- Upgrade: YES
+- Upgrade Effect: Adds armor 
+- Upgrade Tiers: 3
+    - Light armor = +1 armor -10% spawn rate
+    - Medium armor = +2 armor -15% spawn rate
+    - Heavy armor = +3 armor -25% spawn rate
+- Role: Push back enemies and break lines causing openings.
+- Spawn Rate: 30% chance every 2 seconds
+- Special mechanic: Charge - Units will occasionally charge towards enemies in a straight line and continue for 1 seconds in that direction.
+- Combat Builder Build Chance: 15% every 5 seconds
+
+**Archer Hut**
+
+- Description: Soldiers who shoot arrows directionally.
+- Color: Light Green
+- Type: Battlefield building
+- Unit(s): Archers
+- Upgrade: NO
+- Upgrade Effect: NO
+- Role: Kill enemies from a safe distance giving the front lines relief.
+- Spawn Rate: 45% chance every 2 seconds.
+- Combat Builder Build Chance: 25% chance every 5 seconds.
+- Fire Rate: 30% chance every 3 seconds
+- Special Mechanic: Archers shoot arrows toward enemy direction. Arrows despawn after 1 second meaning it missed if it doesn't hit a target.
+
+**Workshop**
+
+- Description: A unit meant to shake the battlefield, knock down enemy walls, and turn the tides of war.
+- Color: Brown
+- Type: Battlefield building
+- Unit(s): Catapult
+- Upgrade: YES
+- Upgrade Effect: Makes projectiles leave a area of fire for 2 seconds.
+- Upgrade Tiers: 1
+    - Add fire explosion property to projectile 
+- Role: Blast holes in enemy lines and destroy enemy buildings
+- Spawn Rate: 3% chance every 2 seconds
+- Combat Builder Build Chance: 5% every 5 seconds
+- Special Mechanic: Catapults shoot arrows toward enemy direction. They target enemy buildings. Projectiles can "fly" in the air for 3 seconds. When the 3 seconds is up it causes a small explosion at the impact site killing all enemies and destroying all enemy buildings in that radius.
+- Fire Rate: 10% chance every 3 seconds
+
+**Elf**
+
+**Elven Barracks**
 
 - Description: 
+- Color: 
+- Type:
 - Unit(s): 
-- Population: 
 - Upgrade: 
 - Upgrade Effect: 
 - Upgrade Tiers: 
@@ -252,12 +313,14 @@ Elite Barracks
     - 
 - Role: 
 - Spawn Rate: 
+- Combat Builder Build Chance: 
 
-Stables
+**Druid Hall**
 
 - Description: 
+- Color: 
+- Type:
 - Unit(s): 
-- Population: 
 - Upgrade: 
 - Upgrade Effect: 
 - Upgrade Tiers: 
@@ -267,12 +330,14 @@ Stables
     - 
 - Role: 
 - Spawn Rate: 
+- Combat Builder Build Chance: 
 
-Archer Hut
+**Elite Archer Hut**
 
 - Description: 
+- Color: 
+- Type:
 - Unit(s): 
-- Population: 
 - Upgrade: 
 - Upgrade Effect: 
 - Upgrade Tiers: 
@@ -282,12 +347,14 @@ Archer Hut
     - 
 - Role: 
 - Spawn Rate: 
+- Combat Builder Build Chance: 
 
-Workshop
+**Glaive Workshop**
 
 - Description: 
+- Color: 
+- Type:
 - Unit(s): 
-- Population: 
 - Upgrade: 
 - Upgrade Effect: 
 - Upgrade Tiers: 
@@ -297,14 +364,13 @@ Workshop
     - 
 - Role: 
 - Spawn Rate: 
+- Combat Builder Build Chance: 
 
-Elf
-
-Elven Barracks
+**Special: Ent Grove**
 
 - Description: 
+- Color: 
 - Unit(s): 
-- Population: 
 - Upgrade: 
 - Upgrade Effect: 
 - Upgrade Tiers: 
@@ -314,12 +380,16 @@ Elven Barracks
     - 
 - Role: 
 - Spawn Rate: 
+- Combat Builder Build Chance: 
 
-Druid Hall
+**Dwarf**
+
+**Dwarven Barracks**
 
 - Description: 
+- Color: 
+- Type:
 - Unit(s): 
-- Population: 
 - Upgrade: 
 - Upgrade Effect: 
 - Upgrade Tiers: 
@@ -329,12 +399,14 @@ Druid Hall
     - 
 - Role: 
 - Spawn Rate: 
+- Combat Builder Build Chance: 
 
-Elite Archer Hut
+**Dwarven Hammer Hall**
 
 - Description: 
+- Color: 
+- Type:
 - Unit(s): 
-- Population: 
 - Upgrade: 
 - Upgrade Effect: 
 - Upgrade Tiers: 
@@ -344,12 +416,14 @@ Elite Archer Hut
     - 
 - Role: 
 - Spawn Rate: 
+- Combat Builder Build Chance: 
 
-Glaive Workshop
+**Musket Hut**
 
 - Description: 
+- Color: 
+- Type:
 - Unit(s): 
-- Population: 
 - Upgrade: 
 - Upgrade Effect: 
 - Upgrade Tiers: 
@@ -359,12 +433,14 @@ Glaive Workshop
     - 
 - Role: 
 - Spawn Rate: 
+- Combat Builder Build Chance: 
 
-Special: Ent Grove
+**Hog Rider Stable**
 
 - Description: 
+- Color: 
+- Type:
 - Unit(s): 
-- Population: 
 - Upgrade: 
 - Upgrade Effect: 
 - Upgrade Tiers: 
@@ -374,14 +450,14 @@ Special: Ent Grove
     - 
 - Role: 
 - Spawn Rate: 
+- Combat Builder Build Chance: 
 
-Dwarf
-
-Dwarven Barracks
+**Cannon Workshop**
 
 - Description: 
+- Color: 
+- Type:
 - Unit(s): 
-- Population: 
 - Upgrade: 
 - Upgrade Effect: 
 - Upgrade Tiers: 
@@ -391,12 +467,14 @@ Dwarven Barracks
     - 
 - Role: 
 - Spawn Rate: 
+- Combat Builder Build Chance: 
 
-Dwarven Hammer Hall
+**Special: Golem Lab**
 
-- Description: 
+- Description:
+- Color:  
+- Type:
 - Unit(s): 
-- Population: 
 - Upgrade: 
 - Upgrade Effect: 
 - Upgrade Tiers: 
@@ -406,66 +484,7 @@ Dwarven Hammer Hall
     - 
 - Role: 
 - Spawn Rate: 
-
-Musket Hut
-
-- Description: 
-- Unit(s): 
-- Population: 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
-- Spawn Rate: 
-
-Hog Rider Stable
-
-- Description: 
-- Unit(s): 
-- Population: 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
-- Spawn Rate: 
-
-Cannon Workshop
-
-- Description: 
-- Unit(s): 
-- Population: 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
-- Spawn Rate: 
-
-Special: Golem Lab
-
-- Description: 
-- Unit(s): 
-- Population: 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
-- Spawn Rate: 
+- Combat Builder Build Chance: 
 
 **NON-HUMANOID**
 
