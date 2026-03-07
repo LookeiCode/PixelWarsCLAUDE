@@ -212,6 +212,19 @@ Buildings often have some mechanic. Meaning they function different than "drawn"
 
 Buildings vary between factions. Humanoid buildings (human, elf, dwarf) are similar in function though some may have different names and some may even have their own unique buildings. Non humanoid (horde, insectoid, undead) often have entirely different mechanics, buildings (including job), and behaviors.
 
+All unit color reflects their building color. Buildings are a pixel surrounded on every side by other pixels. The pixel on the inside is  the "heart" if it is touched it will catch onf ire and be destroyed. The outer "shell" pixels have a 80% chance not to be destroyed for every contact made. Giants, Monstrosities, and heroes always have 100% chance to destroy the outer shell.
+
+It looks like this:
+
+[][][]
+[]<3[]
+[][][]
+
+The <3 in the center is the "heart"
+The [] represents an outer shell pixel
+
+It is actually the outer shell that causes spawns. So think of it as x8 chance (since there's a total of 8 outer shell pixels around the heart) x the % for the unit to spawn.
+
 **HUMANOID JOB BUILDINGS**
 
 **GENERAL**
@@ -243,9 +256,8 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
 - Unit(s): Knights
 - Upgrade: NO
 - Upgrade Effect: NO
-- Role: Turn the tides and hold the line.
-- Spawn Rate: 10% chance every 2 seconds.
-- Special mechanic: They have +3 armor. If they touch an elite barrack all their lost armor is restored. They also have a special ability they have a 10% chance to use every 5 seconds. It's a sweeping strike infront of them. Kills all enemies it touches unless they have armor or they're a giant or monstrosity class enemy. In that case it does 3 damage.
+- Role: Turn the tides and hold the line. Human tanks.
+- Special mechanic: They have +3 armor. If they touch an elite barrack all their lost armor is restored. All elite barracks have their own Blacksmith. Convenient! They also have a special ability; they have a 10% chance to use every 5 seconds. It's a sweeping crescent strike in front of them. Kills all enemies it touches unless they have armor or they're a giant or monstrosity class enemy. In that case it does 3 HP damage.
 - Combat Builder Build Chance: 1% every 5 seconds
 
 **Stables**
@@ -386,31 +398,29 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
 
 **Dwarven Barracks**
 
-- Description: 
-- Color: 
-- Type:
-- Unit(s): 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
-- Spawn Rate: 
-- Combat Builder Build Chance: 
+- Description: Basic axe wielding soldier/berserker for the dwarven armies.
+- Color: Beige
+- Type: Battlefield building
+- Unit(s): Axeman or Berserker (95% axeman 5% berserker)
+- Upgrade: YES
+- Upgrade Effect: Unlocks berserker
+- Upgrade tiers: 1
+    - Unlocks berserker spawn
+- Role: Cannon fodder. Adds massive numbers to the field.
+- Spawn Rate: 60% chance to spawn every 2 seconds.
+- Combat Builder Build Chance: 35% every 5 seconds
+- Special mechanic: Berserkers will only die once they kill 2 enemies with a 50% chance of living on the 2nd kill and can kill a 3rd final enemy before truly dying.
 
 **Dwarven Hammer Hall**
 
-- Description: 
-- Color: 
-- Type:
-- Unit(s): 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
+- Description: The dwarves elite units
+- Color: Light Brown
+- Type: Battlefield building
+- Unit(s): Hammerguard
+- Upgrade: YES
+- Upgrade Effect: Adds radius ability + armor 
+- Upgrade Tiers: 4
+    - +1 Armor
     - 
     - 
     - 
