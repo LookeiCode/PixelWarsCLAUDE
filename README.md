@@ -245,7 +245,7 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
 - Upgrade Effect: NO
 - Role: Turn the tides and hold the line.
 - Spawn Rate: 10% chance every 2 seconds.
-- Special mechanic: They have +3 armor. If they touch an elite barrack all their lost armor is restored.
+- Special mechanic: They have +3 armor. If they touch an elite barrack all their lost armor is restored. They also have a special ability they have a 10% chance to use every 5 seconds. It's a sweeping strike infront of them. Kills all enemies it touches unless they have armor or they're a giant or monstrosity class enemy. In that case it does 3 damage.
 - Combat Builder Build Chance: 1% every 5 seconds
 
 **Stables**
@@ -254,7 +254,6 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
 - Color: Light Brown
 - Type: Battlefield building
 - Unit(s): Calvary
-- Population: 
 - Upgrade: YES
 - Upgrade Effect: Adds armor 
 - Upgrade Tiers: 3
@@ -300,87 +299,88 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
 
 **Elven Barracks**
 
-- Description: 
-- Color: 
-- Type:
-- Unit(s): 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
-- Spawn Rate: 
-- Combat Builder Build Chance: 
+- Description: Basic soldier for the elven armies.
+- Color: Green
+- Type: Battlefield building
+- Unit(s): Swordsman + Spearman (has 50% chance to spawn either)
+- Upgrade: NO
+- Upgrade Effect: NO
+- Role: Cannon fodder. Adds massive numbers to the field.
+- Spawn Rate: 60% chance to spawn every 2 seconds.
+- Combat Builder Build Chance: 35% every 5 seconds
 
 **Druid Hall**
 
-- Description: 
-- Color: 
-- Type:
-- Unit(s): 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
-- Spawn Rate: 
-- Combat Builder Build Chance: 
+- Description: A unique unit that summons animals to fight for it. Doesn't attack, only summons.
+- Color: Dark Green
+- Type: Battlefield Building
+- Unit(s): Druid
+- Upgrade: NO
+- Upgrade Effect: NO
+- Summons: 
+    - Tiger - 15% chance per 5 seconds
+    - Bear - 10% chance per 5 seconds +1 armor
+    - Elephant Stampede - 1% chance per 5 seconds - spawns 10 Elephants that run in the direction of the enemy. +1 armor per elephant. They despawn after 2 seconds. Destroys buildings on touch.
+    - Giant Eagle - 0.5% chance every 5 seconds - crashes down on the ground at random up to 5 times killing all enemy units in the radius. After the 5 attacks it ends with destroying an enemy building then despawns.
+- Role: Turn the tides of battle at random in a big way.
+- Spawn Rate: 10% chance every 2 seconds.
+- Combat Builder Build Chance: 1% every 5 seconds
 
 **Elite Archer Hut**
 
-- Description: 
-- Color: 
-- Type:
-- Unit(s): 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
-- Spawn Rate: 
-- Combat Builder Build Chance: 
+- Description: A feared enemy skilled in both melee glaives and archery
+- Color: Purple
+- Type: Battlefield Building
+- Unit(s): Glaive Archer
+- Upgrade: YES
+- Upgrade Effect: Armor and a 2 skills
+- Upgrade Tiers: 4
+    - Penetrating Shot: Normal arrows can now penetrate through an enemy and kill an extra one.
+    - +1 Armor
+    - Glaive Counter: Has a 50% chance to kill an enemy instead that would've killed the Glaive Archer.
+    - Multishot: Archer shoots 3 directional arrows at enemies. Has a 10% chance to cast every 5 seconds. -10% fire rate.
+- Role: Provide significant ranged advantage; especially when upgraded.
+- Spawn Rate: 5% every 2 seconds.
+- Combat Builder Build Chance: 3% chance every 5 seconds.
+- Fire Rate: 25% chance every 3 seconds
 
 **Glaive Workshop**
 
-- Description: 
-- Color: 
-- Type:
-- Unit(s): 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
-- Spawn Rate: 
-- Combat Builder Build Chance: 
+- Description: War machines that shoot massive glaives into enemy lines. Not build for taking down enemy buildings but instead built to cleave down enemy soldiers in big amounts.
+- Color: Burgundy
+- Type: Battlefield Building
+- Unit(s): Glaive Thrower
+- Upgrade: YES
+- Upgrade Effect: Increases % to shoot
+- Upgrade Tiers: 1
+    - Increases chance to shoot by 10%
+- Role: Decimate enemy lines.
+- Spawn Rate: 10% chance every 3 seconds
+- Combat Builder Build Chance: 3% chance every 5 seconds
+- Fire Rate: 10% chance every 3 seconds
 
 **Special: Ent Grove**
 
-- Description: 
-- Color: 
-- Unit(s): 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
-- Spawn Rate: 
-- Combat Builder Build Chance: 
+- Description: A giant walking pissed off sentient tree.
+- Color: Neon Green
+- Type: Battlefield Building
+- Unit Type: Giant
+- Health Points: 10
+- Unit(s): Ent
+- Upgrade: YES
+- Upgrade Effect: Armor/HP + a skill 
+- Upgrade Tiers: 4
+    - +1 Armor
+    - +5 HP
+    - +1 Armor
+    - Natures Wrath: An explosion that kills all initial enemies in its radius. Spreads green roots within that radius that enemies have to chop through. Elves can move freely on it. Despawns in 10 seconds. Acts like temporary area denial. Has a 5% chance to cast every 5 seconds.
+- Role: Destroy enemies without mercy and be the tank AND cannon of the elven army.
+- Spawn Rate: 0.5% chance every 3 seconds.
+- Combat Builder Build Chance: 0.5% chance every 5 seconds.
+- Combat Mechanic: 
+    - Stomp: Occasionally smashes the ground for a small radius around the Ent and kills all enemies nearby. 10% chance every 5 seconds.
+    - Throw: Throws a boulder at enemies or enemy buildings. Has radius similar to a catapult. 5% chance every 5 seconds
+    - Tree Swipe: Uses a tree and swipes a crescent in front of the Ent killing all soldiers. 5% chance every 5 seconds
 
 **Dwarf**
 
