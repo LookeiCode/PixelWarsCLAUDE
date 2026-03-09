@@ -418,15 +418,15 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
 - Type: Battlefield building
 - Unit(s): Hammerguard
 - Upgrade: YES
-- Upgrade Effect: Adds radius ability + armor 
+- Upgrade Effect: Adds a radius ability and throw ability + armor 
 - Upgrade Tiers: 4
     - +1 Armor
-    - 
-    - 
-    - 
-- Role: 
-- Spawn Rate: 
-- Combat Builder Build Chance: 
+    - Hammer Throw: Throws hammer ahead killing a singular target. Des pawns after 1 second if no hits. 50% chance every 5 seconds.
+    - +1 Armor
+    - Hammer Smash: Smashed the ground for a small radius around the Hammerguard, and sends out "shockwave" projectiles in 5 directions around the Hammerguard. Projectiles last 1 second before despawn if no contact is made. Has a 5% every 5 seconds to cast.
+- Role: Smashes foes down clearing the way for their berserker brothers.
+- Spawn Rate: 5% every 2 seconds.
+- Combat Builder Build Chance: 3% chance every 5 seconds.
 
 **Musket Hut**
 
