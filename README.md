@@ -424,26 +424,28 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
     - Hammer Throw: Throws hammer ahead killing a singular target. Des pawns after 1 second if no hits. 50% chance every 5 seconds.
     - +1 Armor
     - Hammer Smash: Smashed the ground for a small radius around the Hammerguard, and sends out "shockwave" projectiles in 5 directions around the Hammerguard. Projectiles last 1 second before despawn if no contact is made. Has a 5% every 5 seconds to cast.
-- Role: Smashes foes down clearing the way for their berserker brothers.
+- Role: Smashes foes down clearing the way for their berserker brothers. 
 - Spawn Rate: 5% every 2 seconds.
 - Combat Builder Build Chance: 3% chance every 5 seconds.
 
 **Musket Hut**
 
-- Description: 
-- Color: 
-- Type:
-- Unit(s): 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
-- Spawn Rate: 
-- Combat Builder Build Chance: 
+- Description: Angry dwarves with muskets that shoot directional bullets
+- Color: Chestnut
+- Type: Battlefield building
+- Unit(s): Dwarf Blaster
+- Upgrade: YES
+- Upgrade Effect: Increases kill count + special effects
+- Upgrade Tiers: 4
+    - Iron Bullet: Kill 2 targets total. Normal fire rate.
+    - Silver Bullet: Kill 2 targets total. Normal fire rate. Does extra damage to the undead (kills 3 targets total for undead targets).
+    - Gold Bullet: Kill 3 targets total. Normal fire rate. Same as silver bullet for killing undead except it kills 4 targets.
+    - Obsidian Bullet: Kill 3 targets total. Normal fire rate. Kills 5 undead total. The bane of giants and monsters 
+    does 5 HP damage.
+- Role: Blast enemies out of existence
+- Spawn Rate: 5% every 2 seconds.
+- Combat Builder Build Chance: 25% chance every 5 seconds.
+- Fire Rate: 10% chance every 3 seconds
 
 **Hog Rider Stable**
 
@@ -498,18 +500,35 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
 
 **NON-HUMANOID**
 
-Horde
+<!-- 
+Horde - TBD
 
-Insectoid
+Insectoid - TBD
 
-Undead
+Undead - TBD 
+-->
 
 **NON-HUMANOID JOB BUILDINGS**
 
-## BUILDING UPGRADES
-
+<!-- - TBD -->
 
 ## WALLS
+
+Walls keep invaders out.
+
+Walls can be upgraded by upgraders. There are 3 tiers.
+
+Dwarves typically don't use walls since they burrow deep into mountains. Their gates are typically more fortified and stronger than any other gate though.
+
+Non-humanoid enemies have their own unique kingdoms and combat styles. Especially the undead and insectoids. The Horde use walls but they cant be upgraded and they are mainly just loaded with spikes to kill invaders. Their wallsa are in small sections that have have "thorn HP" meaning if a wall segment has 20 thorn HP then that wall kills 10 enemies who touch it then the wall breaks. The Horde doesn't expect anyone to reach their city. They prioritize a massive offense over defense.
+
+Enemy siege weapons, giants, or monstrosities are used to break down walls/holes into them. They literally chip away at them by bits and pieces chunks by chunks. Siege projectiles explode on contact when touching a wall and giants/monstrosities do the same but they get to hit the wall 3 times before dying. 
+
+The one special exception is the undead.When a ghoul touches a wall it stays on the wall. When more ghouls join that ghoul they become bigger and bigger until they eventually "climb over" the wall. It is meant to be that the undead pile on one another until they are able to just simply climb over. While in this "biomass" state they are vulnerable to fire. So if any fire touches the biomass the entire mob will burn, but this will deteriorate the wall more and more that it happens.
+
+**Gates**
+
+This also applies to gates as well. Same functionality. The only difference is that gates have a static HP and once it reaches 0 it burns/collapses. Gates haver more HP per tier upgrade. They also respawn in 1 minute from upgraders if you have the right resources.
 
 
 ## SIEGES
