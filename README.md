@@ -274,7 +274,7 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
     - Heavy armor = +3 armor -25% spawn rate
 - Role: Push back enemies and break lines causing openings.
 - Spawn Rate: 30% chance every 2 seconds
-- Special mechanic: Charge - Units will occasionally charge towards enemies in a straight line and continue for 1 seconds in that direction.
+- Special mechanic: Charge - Units will occasionally (10% chance) charge towards enemies in a straight line and continue for 1 seconds in that direction every 5 seconds.
 - Combat Builder Build Chance: 15% every 5 seconds
 
 **Archer Hut**
@@ -449,68 +449,66 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
 
 **Hog Rider Stable**
 
-- Description: 
-- Color: 
-- Type:
-- Unit(s): 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
-- Spawn Rate: 
-- Combat Builder Build Chance: 
+- Description: Dwarves riding armored hogs into battle.
+- Color: Blue
+- Type: Battlefield Building
+- Unit(s): Dwarf Hog Rider
+- Upgrade: YES
+- Upgrade Effect: Armor + 1 ability 
+- Upgrade Tiers: 2
+    - +1 Armor
+    - Angry Hog: Hog charge ability chance increased by 15%
+- Role: Punch holes in enemy lines
+- Mechanic: Directional chargers. 5% to charge toward the enemy in a straight line for 1 second every 5 seconds.
+- Spawn Rate: 30% chance every 2 seconds
+- Combat Builder Build Chance: 15% chance every 5 seconds
 
 **Cannon Workshop**
 
-- Description: 
-- Color: 
-- Type:
-- Unit(s): 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
-- Spawn Rate: 
-- Combat Builder Build Chance: 
+- Description: Dwarves look big explosions so naturally they love cannons that blow up their enemies
+- Color: Orange
+- Type: Battlefield Building
+- Unit(s): Dwarven (Mega) Cannon  
+- Upgrade: YES
+- Upgrade Effect: Unlocks Mega Cannon spawn chance
+- Upgrade Tiers: 1
+    - 0.5% chance to spawn a Mega Cannon instead of a normal Cannon. (Mega cannons explosions have x2 the radius and duration/distance of normal cannons).
+- Role: Blast holes into enemy lines, buildings, and walls.
+- Spawn Rate: 5% every 2 seconds
+- Fire Rate: 10% every 3 seconds
+- Combat Builder Build Chance: 5% every 5 seconds.
 
 **Special: Golem Lab**
 
-- Description:
-- Color:  
-- Type:
-- Unit(s): 
-- Upgrade: 
-- Upgrade Effect: 
-- Upgrade Tiers: 
-    - 
-    - 
-    - 
-    - 
-- Role: 
-- Spawn Rate: 
-- Combat Builder Build Chance: 
+- Description: Dwarves are no talented with stone that they can make it come alive as stone guardians!
+- Color: Yellow
+- Type: Battlefield Building
+- Unit(s): [Type] Golem
+- Upgrade: YES
+- Upgrade Effect: Unlocks chance at different Golem type spawns (default is stone)
+- Upgrade Tiers: 4
+    - (default) Stone Golem: +1 armor (light grey)
+    - Iron Golem +2 armor. 5% every 5 seconds. (grey)
+    - Precious Golem: +2 armor. Directional charge for 1s 5% chance every 3 seconds (changes between white and yellow) 3% every 5 seconds
+    - Obsidian Golem: Has +3 armor. Directional charge for 1s 10% chance every 3 seconds (yellow) 1% every 5 seconds
+    - Behemoth Golem: Giant class. 10 HP. +5 armor. Stomp radius ability 10% every 5 seconds. (red) 0.2% every 5 seconds
+- Role: This is the dwarves major advantage on the battlefield that no other faction can mimic.
+- Spawn Rate: 10% for default. Other golems have their own spawn mentioned above.
+- Combat Builder Build Chance: 1% chance every 5 seconds
 
 **NON-HUMANOID**
 
 <!-- 
-Horde - TBD
+Horde - TBD in V2
 
-Insectoid - TBD
+Insectoid - TBD in V2
 
-Undead - TBD 
+Undead - TBD in V2
 -->
 
 **NON-HUMANOID JOB BUILDINGS**
 
-<!-- - TBD -->
+<!-- - TBD in V2 -->
 
 ## WALLS
 
@@ -520,7 +518,7 @@ Walls can be upgraded by upgraders. There are 3 tiers.
 
 Dwarves typically don't use walls since they burrow deep into mountains. Their gates are typically more fortified and stronger than any other gate though.
 
-Non-humanoid enemies have their own unique kingdoms and combat styles. Especially the undead and insectoids. The Horde use walls but they cant be upgraded and they are mainly just loaded with spikes to kill invaders. Their wallsa are in small sections that have have "thorn HP" meaning if a wall segment has 20 thorn HP then that wall kills 10 enemies who touch it then the wall breaks. The Horde doesn't expect anyone to reach their city. They prioritize a massive offense over defense.
+Non-humanoid enemies have their own unique kingdoms and combat styles. Especially the undead and insectoids. The Horde use walls but they cant be upgraded and they are mainly just loaded with spikes to kill invaders. Their walls are in small sections that have have "thorn HP" meaning if a wall segment has 20 thorn HP then that wall kills 10 enemies who touch it then the wall breaks. The Horde doesn't expect anyone to reach their city. They prioritize a massive offense over defense.
 
 Enemy siege weapons, giants, or monstrosities are used to break down walls/holes into them. They literally chip away at them by bits and pieces chunks by chunks. Siege projectiles explode on contact when touching a wall and giants/monstrosities do the same but they get to hit the wall 3 times before dying. 
 
@@ -543,7 +541,25 @@ Invaders 1 shot and destroy homes (homes spawn civilians) but job buildings are 
 
 Lastly, to give invaders a slight advantage because only 1 or 2 usually get in at a time, when they enter the city and become an invader, 2 invaders spawn from 1 unit.
 
-## LANDSCAPE
+## DRAWABLE LANDSCAPES
+
+Landscapes are drawn on to the canvas. You are sculpting the battlefield while paused before you unleash it.
+
+There are 2 brushes.
+- Solid
+- Speckle
+
+Solid is just what it sounds like. Speckle polkadots whatever you have selected. Rock for example would be speckled on to the battlefield if you  used this with rock.
+
+You can set your brush size/radius and this is shown with an outline.
+
+You can also do point to point. So you select one point and then another and it creates a line of whatever landscape element you have selected between teh two points.
+
+And lastly you can fill. When you click a landscape with a different landscape selected with fill toggled on then that entire landscape (even battlefield) turns into your selected landscape.
+
+**Mouse Hover Feature**
+
+Another important feature is whenever you hover your mouse over anything; a unit, landscape, etc it will tell you and display teh name of what your mouse is hovering over in he bottom right corner.
 
 **Battlefield / Canvas**
 Color: Black
@@ -577,145 +593,213 @@ Role: Slows units that enter except for dwarves.
 Mechanic: Slows units that enter except for dwarves. Has a 10% chance every move to break any war machine that enters.
 
 **Bridge**
-Color:
-Role:
-Mechanic: 
+Color: Dark Brown
+Role: Lets units and war machines cross water.
+Mechanic: What the role says.
 
 **River**
 Color: Blue
 Role: Slows units during and 5 seconds after they exit the water.
-Mechanic: Slows units. Units have a 5% chance to drown/die every move. Giants and monstrosities are immune to slow and death chance.
+Mechanic: Slows units. Units have a 5% chance to drown/die every move. Vehicles/war machines can't pass. Giants and monstrosities are immune to slow and death chance.
 
 **Stream**
 Color: Light blue
-Role: 
-Mechanic: 
+Role: Vehicles/war machines can't pass. 
+Mechanic: Combat Builder chance to make any building increases by 5% in radius of streams. Soldiers love an easy water supply to refresh.
 
 **Ocean**
-Color: 
-Role: 
-Mechanic: 
+Color: Baby Blue + sparkles white pixels randomly to simulate gleam from the sun
+Role: For large scale/naval maps.
+Mechanic: Naval battles and invasion simulations to separate lands.
+
+(Warships and naval battle mechanics will be fleshed out later in V2)
 
 **Ice**
-Color: 
-Role: 
+Color: Icy White Blue
+Role: Changes the rules of the battlefield.
 Mechanic: 
+- Freezes water into ice if it touches it.
+- All units on ice no matter what they are (unless giants or monstrosities) all become 1 hit. All armor is reduced to 0 and when units collide there's a 50% chance that one or the other dies at random. Good footing is important!
 
 **Rock**
-Color: 
-Role: 
+Color: Brown
+Role: Obstacle
 Mechanic: 
+- Used to create blocks, choke points, or just general obstructions.
+- Can contain ores that when touched by a unit automatically transfer to that factions battlefield storage house or city storage house.
+- Can be broken and chipped at by explosives or vehicle/giant/monster projectiles (on contact).
+- All Dwarven units can directly chisel at rock and burrow in. They have a 5% chance on contact to mine rock.
 
 **Mountain**
-Color: 
-Role: 
+Color: Dark Brown
+Role: Obstacle
 Mechanic: 
+- Functions just like rock
+- Contains more ores than rock
+- Dwarves make their cities and live in mountains
+- When Dwarven city grounds touch mountain a barrier is created to separate the two. That barrier is strong as obsidian.
 
 **Ruins**
-Color: 
-Role: 
-Mechanic: 
+Color: Light Grey
+Role: Random battlefield obstacle
+Mechanic: No mechanic. Just exists to make the battlefield interesting.
 
 **Lava**
-Color: 
-Role: 
-Mechanic: 
+Color: Glows red, yellow, and orange. Transitions between colors randomly.
+Role: Look cool and spice uyp the battlefield.
+Mechanic: Has a 5% chance to kill any unit on contact (they tripped and fell in) 
 
 **Sand**
-Color: 
-Role: 
-Mechanic: 
+Color: Yellow
+Role: For beaches and what not
+Mechanic: Unit are only slightly slower. War machines are slow.
 
-## DRAWABLE BUILDINGS
+Ocean and Lava animations: How i did it in WxSand was i made the element ocean randomly turn into "sun gleam" which was white, and when sun gleam touched ocean (which it would for sure) then eventually it would turn back into ocean again. I made the reaction to sun gleam a lower chance and the chance to turn back into ocean faster.
+
+Same for lava, yellow would be lava1, red was lava2 and orange was lava3 and i made it where one would have a chance into the other 2, and did that for al of them so the color shifted constantly at random.
+
+Not saying we need to do it this way, especially if there's a better way, but it's one way i did it in WxSand. It was actually the only way i could.
+
+## DRAWABLE BUILDINGS (HUMANOIDS)
 
 **City Grounds**
-Color: 
-Role: 
-Mechanic: 
+Color: White (faction color takes over when civilians build their houses on top)
+Role: Where civilians, workers and guards roam around.
+Mechanic: This is the foundation of any city.
 
 **City Gate**
-Color: 
-Role: 
+Color: Brown
+Role:  Keep enemies outside
 Mechanic: 
+- Converts civilians at random into Combat Builders.
+- Starts with 10 HP and each upgrade gives 15 more HP. 
+- If it's a Dwarf gate it starts at 20 Hp and gets 25 per tier.
+- Can be upgraded 6 tiers. Starts at wood.
+    - 1: Reinforced Wood (Dark Brown) + (30 wood + 10 iron ingots)
+    - 2: Stone (Grey) + (30 wood +  30 stone + 15 iron ingots)
+    - 3: Iron (Dark Grey) + (50 wood + 20 iron ingots)
+    - 4: Silver (White) + (50 wood + 10 iron ingots + 10 silver ingots) 
+    - 5: Gold (Gold) + (50 wood + 10 silver ingots + 10 gold ingots)
+    - 6: Obsidian (Black with gold specs) + (100 wood + 50 stone + 5 iron/silver/gold ingots + 10 obsidian ingots)
 
 **City Walls**
-Color: 
-Role: 
+Color: Brown
+Role:  Keep enemies outside
 Mechanic: 
+- Turrets can be built on top of the ramparts and also be armed with archers.
+- Can be upgraded 6 tiers. Starts at wood.
+    - 1: Reinforced Wood (Dark Brown) + (30 wood + 10 iron ingots)
+    - 2: Stone (Grey) + (30 wood +  30 stone + 15 iron ingots)
+    - 3: Iron (Dark Grey) + (50 wood + 20 iron ingots)
+    - 4: Silver (White) + (50 wood + 10 iron ingots + 10 silver ingots) 
+    - 5: Gold (Gold) + (50 wood + 10 silver ingots + 10 gold ingots)
+    - 6: Obsidian (Black with gold specs) + (100 wood + 50 stone + 5 iron/silver/gold ingots + 10 obsidian ingots)
 
 **Castle**
-Color: 
-Role: 
-Mechanic: 
+Color: Grey
+Role: Keep the king save inside.
+Mechanic: No mechanic, just castle walls.
 
 **Castle Gate**
-Color: 
-Role: 
+Color: Brown
+Role: Keep invaders outside
 Mechanic: 
+- Has 50 HP (invaders do 1 damage per contact)
 
 **Throne Room**
-Color: 
-Role: 
+Color: Dark Red 
+Role: Where the kind/leader resides
 Mechanic: 
+- Guard spawn rate is increased in this area by 20%
+- 4 Guard Houses that spawn guards randomly spawn inside the throne room (generally tries for the edges or corners)
 
+**King/Leader**
+Color: Depends on faction 
+Role: Acts as the king/leaders defensive layer.
+Mechanic: 
+- When an enemy touches the king/leader element it has a 10% chance to chip away. This simulates the armor/skin.
+- If the enemy reaches the "Heart" within and comes into contact with it, it has a 100% chance to kill the king causing the element to combust and to send a "death shockwave" out that consumes the whole battlefield but only killing units and buildings of that faction. City walls and what not stay untouched and are left like ruins of a defeated kingdom.
+- Arrows have a 20% chance to chip away and last up to 3 pixels of damage. That means it has 20% chance per every pixel out of 3. The arrow will despawn on the 3rd pixel killed.
+
+**Heart**
+Color: Red
+Role: Self explanatory
+Mechanic: Explained above in "King/leader"
 
 ## HERO:
+
+TBD in V2
 
 
 ## HERO CUSTOMIZATION + RPG/ARMOR/WEAPON UPGRADES
 
+TBD in V2
 
-## COMBAT:
+## COMBAT & MOVEMENT
 
+Combat happens on a contact basis. When two units connect they attack each other. It's 50/50 on which unit dies at random. Different factors play a role like armor and what not. If they hae armor and lose the 50/50 they will lose 1 armor instead of their life.
+
+Parry chance is 10% which means neither die. Sparks of yellow visually flash to show a parry happened.
+
+If a projectile like an arrow hits a target it has a 90% chance of killing the target. 10% the target survives.
+If an armored target gets hit with an arrow there's a 10% chance armor is ignored and the target dies.
+If a giant or monstrosity is hit there's a 5% chance it's a "critical hit" and does 3 damage instead of 1.
+Arrows are always directionally fired towards enemies.
+
+Explosive radius based projectiles only ever kill enemies. They never friendly fire. They are always fired directionally towards enemies.
+
+**Movement**
+
+Movement is sporadic and randomized. A unit always bounces around adjacent "tiles/pixels" next to them at random every millisecond. Unless they have a directional mechanic.
 
 ## FACTIONS:
 
-Each faction is diferent and has unique troops thbat distinguish them. They also have one significant stgrenth that makes them stand apart.
-Also in the side panel you can select which factions to add ti the battle and also assign them a team number. For example if elvesd and humans are team 1 then they cant harm eachother but hurt any other team that isnt 1 similar to an RTS. You also click the factions name to open up their element panel and click it again to minimize it.
+Each faction is different and has unique troops that distinguish them. They also have one significant strength that makes them stand apart.
+
+Also in the side panel you can select which factions to add ti the battle and also assign them a team number. For example if elves and humans are team 1 then they cant harm each other but hurt any other team that isn't 1 similar to an RTS. You also click the factions name to open up their element panel and click it again to minimize it.
 
 **Humans**
- - Subfaction = Targs
- - Subfaction = Northern
+ - Subfaction = Targs - TBD IN V2 (FOR NOW HUMANS ARE GENERIC)
+ - Subfaction = Northern - TBD IN V2 (FOR NOW HUMANS ARE GENERIC)
 
-**Targs** - 
-
-Special weapon:
-Vehicle:
-Siege Vehicle:
-
-**Northern** -
+**Targs** - TBD IN V2
 
 Special weapon:
-Vehicle:
-Siege Vehicle:
+
+**Northern** - TBD IN V2
+
+Special weapon:
 
 **Elves**
 
-Special weapon:
-Vehicle:
-Siege Vehicle:
- 
+ Special weapon: TBD IN V2
+
 **Dwarves** - Strong and can take a beating. Lives in stone or the mountains. Hard to penetrate their kingdom or bases. Produces Golems of various sizes. Small, giant, and behemoth. They also have a strong calvary and produce multi-shot cannons that pepper armies with cannonballs.
 
-Special weapon: Mega turret. They rarely produce BFC (big fucking cannon) that can blast a huge chunk out of a wall if it hits. Otherwise the cannonball has a life bar and each life it kills consumes 1 life until done. BFC is rare to be amde and needs certain conditions to be made and the cannonball requires resources so is rarely firedd. It is directional and stationary like a huge turret. 3 can eb active on the field at a time.
-Vehicle:
-Siege Vehicle:
+Special weapon: ADDED IN V2
 
-**Horde** - A collection of Orcs, Trolls, Ogres and Goblins. Orcs are a strong unit that can take on many normal soldiers. Some orcs are frenzied which means they roam and can take one more than the average orc typically, the other normal orc is directional. Trolls are great directional archers. Ogres are mindless brutes that smash through buildings and take on many units but are rare to be produced so only few in numbers often exist on the battlefield. Goblins produce at a rapid pace and when they kill a soldier they have a chance to scavenge a resource  (wood, stone, ingot) and run it back to a battlefield storehouse.
+Mega turret. They rarely produce BFC (big fucking cannon) that can blast a huge chunk out of a wall if it hits. Otherwise the cannonball has a life bar and each life it kills consumes 1 life until done. BFC is rare to be amde and needs certain conditions to be made and the cannonball requires resources so is rarely firedd. It is directional and stationary like a huge turret. 3 can eb active on the field at a time.
 
-Special weapon:
-Vehicle:
-Siege Vehicle:
+**Horde** 
 
-**Insectoid** - Breeds rapidly with disposable units. Overwhelms the enemies with numbers. Many weak grunt type enemies with a few heavy armored enemies. They can have directional attacks and climb walls. They form "Swarms" which is a form of building that their grunts add to. Once a certain nubmer of grunts hits the threshhopld the swarm is unleashed in a massive directional devastating attack. Weak alone but strong in clustered numbers.
+TBD in V2
+
+A collection of Orcs, Trolls, Ogres and Goblins. Orcs are a strong unit that can take on many normal soldiers. Some orcs are frenzied which means they roam and can take one more than the average orc typically, the other normal orc is directional. Trolls are great directional archers. Ogres are mindless brutes that smash through buildings and take on many units but are rare to be produced so only few in numbers often exist on the battlefield. Goblins produce at a rapid pace and when they kill a soldier they have a chance to scavenge a resource  (wood, stone, ingot) and run it back to a battlefield storehouse.
 
 Special weapon:
-Vehicle:
-Siege Vehicle:
 
-**Undead** - Spreads rapidly with disposable units. Overwhelms the enemies with numbers. Revies dead enemies to join their ranks. Spreads like a plague. Able to use mostly all units in the game but as a zombified version. However they roam aimlessly relying on luck to clash their targets.
+**Insectoid** 
 
+TBD in V2
+
+Breeds rapidly with disposable units. Overwhelms the enemies with numbers. Many weak grunt type enemies with a few heavy armored enemies. They can have directional attacks and climb walls. They form "Swarms" which is a form of building that their grunts add to. Once a certain nubmer of grunts hits the threshhopld the swarm is unleashed in a massive directional devastating attack. Weak alone but strong in clustered numbers.
 
 Special weapon:
-Vehicle:
-Siege Vehicle:
+
+**Undead** 
+
+TBD in V2
+
+Spreads rapidly with disposable units. Overwhelms the enemies with numbers. Revies dead enemies to join their ranks. Spreads like a plague. Able to use mostly all units in the game but as a zombified version. However they roam aimlessly relying on luck to clash their targets.
+
+Special weapon:
