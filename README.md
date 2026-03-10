@@ -228,8 +228,9 @@ It is actually the outer shell that causes spawns. So think of it as x8 chance (
 **HUMANOID JOB BUILDINGS**
 
 **GENERAL**
-Hero Hall - Spawns heroes
-Outpost - Spawns combat builders
+Hero Hall - Spawns heroes - TBD IN V2
+
+Outpost - Spawns combat builders (Color always matches faction civilian house color)
 Battlefield Storehouse - Stores resources for battlefield building upgrades.
 
 ## HUMANOID
@@ -272,6 +273,10 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
     - Light armor = +1 armor -10% spawn rate
     - Medium armor = +2 armor -15% spawn rate
     - Heavy armor = +3 armor -25% spawn rate
+- Upgrade Cost By Tier:
+    - 1: 15 Iron ingot + 15 wood
+    - 2: 10 Silver ingot + 5 gold ingot + 30 wood
+    - 3: 5 Obsidian ingot + 5 silver/gold ingot
 - Role: Push back enemies and break lines causing openings.
 - Spawn Rate: 30% chance every 2 seconds
 - Special mechanic: Charge - Units will occasionally (10% chance) charge towards enemies in a straight line and continue for 1 seconds in that direction every 5 seconds.
@@ -300,7 +305,9 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
 - Upgrade: YES
 - Upgrade Effect: Makes projectiles leave a area of fire for 2 seconds.
 - Upgrade Tiers: 1
-    - Add fire explosion property to projectile 
+    - Add fire explosion property to projectile
+- Upgrade Cost By Tier:
+    - 1: 15 Iron ingot + 30 wood + 30 stone
 - Role: Blast holes in enemy lines and destroy enemy buildings
 - Spawn Rate: 3% chance every 2 seconds
 - Combat Builder Build Chance: 5% every 5 seconds
@@ -351,6 +358,11 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
     - +1 Armor
     - Glaive Counter: Has a 50% chance to kill an enemy instead that would've killed the Glaive Archer.
     - Multishot: Archer shoots 3 directional arrows at enemies. Has a 10% chance to cast every 5 seconds. -10% fire rate.
+- Upgrade Cost By Tier:
+    - 1: 15 Iron ingot + 1 silver ingot
+    - 2: 10 Silver ingot + 3 gold ingot
+    - 3: 10 Gold ingot + 1 obsidian ingot
+    - 4: 3 Obsidian ingot + 5 iron/gold/silver ingot + 30 wood
 - Role: Provide significant ranged advantage; especially when upgraded.
 - Spawn Rate: 5% every 2 seconds.
 - Combat Builder Build Chance: 3% chance every 5 seconds.
@@ -366,6 +378,8 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
 - Upgrade Effect: Increases % to shoot
 - Upgrade Tiers: 1
     - Increases chance to shoot by 10%
+- Upgrade Cost By Tier:
+    - 1: 3 Obsidian ingot + 30 wood
 - Role: Decimate enemy lines.
 - Spawn Rate: 10% chance every 3 seconds
 - Combat Builder Build Chance: 3% chance every 5 seconds
@@ -386,6 +400,11 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
     - +5 HP
     - +1 Armor
     - Natures Wrath: An explosion that kills all initial enemies in its radius. Spreads green roots within that radius that enemies have to chop through. Elves can move freely on it. Despawns in 10 seconds. Acts like temporary area denial. Has a 5% chance to cast every 5 seconds.
+- Upgrade Cost By Tier:
+    - 1: 30 Wood + 5 iron ingot
+    - 2: 50 Wood + 5 silver ingot
+    - 3: 50 Wood + 5 silver/gold ingot
+    - 4: 100 Wood + 2 obsidian ingot
 - Role: Destroy enemies without mercy and be the tank AND cannon of the elven army.
 - Spawn Rate: 0.5% chance every 3 seconds.
 - Combat Builder Build Chance: 0.5% chance every 5 seconds.
@@ -406,6 +425,8 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
 - Upgrade Effect: Unlocks berserker
 - Upgrade tiers: 1
     - Unlocks berserker spawn
+- Upgrade Cost By Tier:
+    - 1: 5 Iron/silver ingots
 - Role: Cannon fodder. Adds massive numbers to the field.
 - Spawn Rate: 60% chance to spawn every 2 seconds.
 - Combat Builder Build Chance: 35% every 5 seconds
@@ -424,6 +445,11 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
     - Hammer Throw: Throws hammer ahead killing a singular target. Des pawns after 1 second if no hits. 50% chance every 5 seconds.
     - +1 Armor
     - Hammer Smash: Smashed the ground for a small radius around the Hammerguard, and sends out "shockwave" projectiles in 5 directions around the Hammerguard. Projectiles last 1 second before despawn if no contact is made. Has a 5% every 5 seconds to cast.
+- Upgrade Cost By Tier:
+    - 1: 5 Iron ingots
+    - 2: 2 Obsidian ingots
+    - 3: 10 Iron ingots
+    - 4: 5 Obsidian ingots
 - Role: Smashes foes down clearing the way for their berserker brothers. 
 - Spawn Rate: 5% every 2 seconds.
 - Combat Builder Build Chance: 3% chance every 5 seconds.
@@ -442,6 +468,11 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
     - Gold Bullet: Kill 3 targets total. Normal fire rate. Same as silver bullet for killing undead except it kills 4 targets.
     - Obsidian Bullet: Kill 3 targets total. Normal fire rate. Kills 5 undead total. The bane of giants and monsters 
     does 5 HP damage.
+- Upgrade Cost By Tier:
+    - 1: 10 Iron ingots
+    - 2: 10 Silver ingots
+    - 3: 10 Gold ingots
+    - 4: 10 Obsidian ingots
 - Role: Blast enemies out of existence
 - Spawn Rate: 5% every 2 seconds.
 - Combat Builder Build Chance: 25% chance every 5 seconds.
@@ -458,6 +489,9 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
 - Upgrade Tiers: 2
     - +1 Armor
     - Angry Hog: Hog charge ability chance increased by 15%
+- Upgrade Cost By Tier:
+    - 1: 10 Iron ingots
+    - 2: 2 Obsidian ingots
 - Role: Punch holes in enemy lines
 - Mechanic: Directional chargers. 5% to charge toward the enemy in a straight line for 1 second every 5 seconds.
 - Spawn Rate: 30% chance every 2 seconds
@@ -473,6 +507,8 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
 - Upgrade Effect: Unlocks Mega Cannon spawn chance
 - Upgrade Tiers: 1
     - 0.5% chance to spawn a Mega Cannon instead of a normal Cannon. (Mega cannons explosions have x2 the radius and duration/distance of normal cannons).
+- Upgrade Cost By Tier:
+    - 1: 10 iron ingots + 5 silver/gold ingots + 2 obsidian ingots + 20 wood
 - Role: Blast holes into enemy lines, buildings, and walls.
 - Spawn Rate: 5% every 2 seconds
 - Fire Rate: 10% every 3 seconds
@@ -492,6 +528,11 @@ Battlefield Storehouse - Stores resources for battlefield building upgrades.
     - Precious Golem: +2 armor. Directional charge for 1s 5% chance every 3 seconds (changes between white and yellow) 3% every 5 seconds
     - Obsidian Golem: Has +3 armor. Directional charge for 1s 10% chance every 3 seconds (yellow) 1% every 5 seconds
     - Behemoth Golem: Giant class. 10 HP. +5 armor. Stomp radius ability 10% every 5 seconds. (red) 0.2% every 5 seconds
+- Upgrade Cost By Tier:
+    - 1: 10 Iron ingots
+    - 2: 10 Silver ingots + 5 gold ingots
+    - 3: 10 Gold ingots + 5 obsidian ingots
+    - 4: 10 Obsidian ingots
 - Role: This is the dwarves major advantage on the battlefield that no other faction can mimic.
 - Spawn Rate: 10% for default. Other golems have their own spawn mentioned above.
 - Combat Builder Build Chance: 1% chance every 5 seconds
@@ -759,6 +800,11 @@ Each faction is different and has unique troops that distinguish them. They also
 Also in the side panel you can select which factions to add ti the battle and also assign them a team number. For example if elves and humans are team 1 then they cant harm each other but hurt any other team that isn't 1 similar to an RTS. You also click the factions name to open up their element panel and click it again to minimize it.
 
 **Humans**
+
+House/Civilian color: White
+
+Versatile and highly organized. Humans build vast kingdoms with fortified cities and disciplined armies. Their forces rely on balanced warfare—armored knights, skilled swordsmen, disciplined archers, and powerful siege weapons like catapults. With strong cavalry charges and coordinated battlefield tactics, human armies adapt quickly and overwhelm enemies through strategy, numbers, and steel.
+
  - Subfaction = Targs - TBD IN V2 (FOR NOW HUMANS ARE GENERIC)
  - Subfaction = Northern - TBD IN V2 (FOR NOW HUMANS ARE GENERIC)
 
@@ -772,9 +818,17 @@ Special weapon:
 
 **Elves**
 
- Special weapon: TBD IN V2
+House/Civilian color: Lime Green
 
-**Dwarves** - Strong and can take a beating. Lives in stone or the mountains. Hard to penetrate their kingdom or bases. Produces Golems of various sizes. Small, giant, and behemoth. They also have a strong calvary and produce multi-shot cannons that pepper armies with cannonballs.
+Agile and deeply connected to nature. Lives within vast forests and ancient groves that are difficult for enemies to navigate. Masters of ranged warfare with elite archers and glaive warriors who strike quickly and precisely. Druids call upon the power of the wild, summoning powerful Ents and beasts to fight alongside them, while their forces move swiftly through the forest with deadly coordination.
+
+Special weapon: TBD IN V2
+
+**Dwarves** 
+
+House/Civilian color: Light Brown
+
+Strong and can take a beating. Lives in stone or the mountains. Hard to penetrate their kingdom or bases. Produces Golems of various sizes. Small, giant, and behemoth. They also have a strong calvary and produce multi-shot cannons that pepper armies with cannonballs.
 
 Special weapon: ADDED IN V2
 
