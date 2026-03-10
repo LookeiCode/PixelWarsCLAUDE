@@ -528,13 +528,135 @@ The one special exception is the undead.When a ghoul touches a wall it stays on 
 
 **Gates**
 
-This also applies to gates as well. Same functionality. The only difference is that gates have a static HP and once it reaches 0 it burns/collapses. Gates haver more HP per tier upgrade. They also respawn in 1 minute from upgraders if you have the right resources.
+This also applies to gates as well. Same functionality. The only difference is that gates have a static HP and once it reaches 0 it burns/collapses. Gates haver more HP per tier upgrade. They also respawn in 1 minute from upgraders if you have the right resources. Walls do not rebuild.
 
 
 ## SIEGES
 
+Sieges are when walls are breached, but more specifically when enemy units reach inside city walls.
+
+All enemies no matter the unit type turn into and "invader" so if its human it would be "human invader" if it was an elf "elf invader" etc.
+
+Invaders have the same stats across the board across all factions. They die on contact with defenders/guards and do 1 point of damage to any structures or units.
+
+Invaders 1 shot and destroy homes (homes spawn civilians) but job buildings are unaffected. If all workers are killed then the job building is useless. But they can never be destroyed.
+
+Lastly, to give invaders a slight advantage because only 1 or 2 usually get in at a time, when they enter the city and become an invader, 2 invaders spawn from 1 unit.
 
 ## LANDSCAPE
+
+**Battlefield / Canvas**
+Color: Black
+Role: The blank canvas is literally the battlefield itself. Anything you don't draw a landscape on and is black is where battles will take place between units and where battlefield buildings will populate.
+Mechanic: The area where the wars are fought.
+
+**Land**
+Color: Light Green
+Role: Serves as areas small fortresses or bases can be built to give armies a foothold on the battlefield.
+Mechanic: When a unit touches this it turns into a civilian. Land is a unique landscape because it's the only one that can be colonized. Just like city grounds, the civilian can build houses to produce more civilians. This act6s as a small makeshift city/fortress. The outer rim/edge becomes that faction version of barracks.
+
+The idea is for these to provide a huge boost and edge to whatever faction captures it and becomes a strategic advantage. And of course being the whole perimeter spawns units, these "fortresses" pump up A LOT of units.
+
+**Forest**
+Color: Green
+Role: Provides wood and accelerates building growth until resources are depleted.
+Mechanic: 
+- Slows units that enter. 
+- Combat Builders that touch it have a 10% higher chance to produce any building they can produce. 
+- If they don't they have a 70% chance to turn a pixel of the forest into 1 wod resource which goes back to the battlefield storage house if there is one. If not it goes to the city storage house. 
+- The other 20% chance is nothing happens.
+
+**Dense Forest**
+Color: Dark Green
+Role: Gives elves an advantage.
+Mechanic: Dramatically slows anyone who isn't an elf. Elves move normally. Those who are not elves have a 10% chance to go missing (die) every move. Giants and monstrosities don't die and have a 5% on contact to remove a pixel/destroy a part of the forest.
+
+**Rocky Terrain**
+Color: Grey w/ Dark Grey Chunks
+Role: Slows units that enter except for dwarves.
+Mechanic: Slows units that enter except for dwarves. Has a 10% chance every move to break any war machine that enters.
+
+**Bridge**
+Color:
+Role:
+Mechanic: 
+
+**River**
+Color: Blue
+Role: Slows units during and 5 seconds after they exit the water.
+Mechanic: Slows units. Units have a 5% chance to drown/die every move. Giants and monstrosities are immune to slow and death chance.
+
+**Stream**
+Color: Light blue
+Role: 
+Mechanic: 
+
+**Ocean**
+Color: 
+Role: 
+Mechanic: 
+
+**Ice**
+Color: 
+Role: 
+Mechanic: 
+
+**Rock**
+Color: 
+Role: 
+Mechanic: 
+
+**Mountain**
+Color: 
+Role: 
+Mechanic: 
+
+**Ruins**
+Color: 
+Role: 
+Mechanic: 
+
+**Lava**
+Color: 
+Role: 
+Mechanic: 
+
+**Sand**
+Color: 
+Role: 
+Mechanic: 
+
+## DRAWABLE BUILDINGS
+
+**City Grounds**
+Color: 
+Role: 
+Mechanic: 
+
+**City Gate**
+Color: 
+Role: 
+Mechanic: 
+
+**City Walls**
+Color: 
+Role: 
+Mechanic: 
+
+**Castle**
+Color: 
+Role: 
+Mechanic: 
+
+**Castle Gate**
+Color: 
+Role: 
+Mechanic: 
+
+**Throne Room**
+Color: 
+Role: 
+Mechanic: 
 
 
 ## HERO:
