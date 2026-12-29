@@ -832,7 +832,7 @@ Strong and can take a beating. Lives in stone or the mountains. Hard to penetrat
 
 Special weapon: ADDED IN V2
 
-Mega turret. They rarely produce BFC (big fucking cannon) that can blast a huge chunk out of a wall if it hits. Otherwise the cannonball has a life bar and each life it kills consumes 1 life until done. BFC is rare to be amde and needs certain conditions to be made and the cannonball requires resources so is rarely firedd. It is directional and stationary like a huge turret. 3 can eb active on the field at a time.
+Mega turret. They rarely produce BFC (big fucking cannon) that can blast a huge chunk out of a wall if it hits. Otherwise the cannonball has a life bar and each life it kills consumes 1 life until done. BFC is rare to be made and needs certain conditions to be made and the cannonball requires resources so is rarely fired. It is directional and stationary like a huge turret. 3 can eb active on the field at a time.
 
 **Horde** 
 
@@ -872,64 +872,94 @@ Elemental magic is all about destroying things and causing chaos on the battlefi
 
 1. Fire
 Description = Throws a destructive fireball or douses an area in fire
+
 Left click = Click, drag, and release to throw a fireball which explode on impact leaving scattered fire behind for a few seconds.
+
 Right click = Click and hold to douse an area in fire which stays behind for 1-2 seconds.
+
 Super = The longer you hold the longer the wall and distance it can travel. It is a directional wall of fire. Indicated with an arrow the direction you want to send it. Consumes and destroys anything in its path except walls but can do exceptional damage to wooden gates and walls. For each second you hold is how long it lasts traveling across the battlefield. For each second you hold is how long it lasts traveling across the battlefield.
 (Click and hold then move the mouse in the direction you want to send it)
 
 2. Water
 Description = Can be used for destructive or good purposes
-Left click = Click and hold to pour water. Can be used to put fires out, counter fire spells, or water forests causing them to grow outward. If you water them a lot it turns into dense forest.
+
+Left click = Click and hold to pour water. Can be used to put fires out, counter fire spell or water forests causing them to grow outward. If you water them a lot it turns into dense forest.
+
 Right click = Ice. Click and hold. Temporarily freeze water terrain for 1 minute. Can also be used to freeze enemy units.
+
 Super = Creates a directional wall of water. The long you hold the bigger the wall and thickness of it. Pushes units back and destroys buildings. If you hold for 10 seconds or more it becomes a tsunami and 1 shots any unit and building in its path. For each second you hold is how long it lasts traveling across the battlefield. Does no damage to gates and walls though.
 (Click and hold then move the mouse in the direction you want to send it)
 
 3. Wind
 Description = Blast units and buildings with destructive wind gusts
+
 Left click = A directional gust that you "place" and that blows enemies back for 3 seconds
+
 Right click = Click and hold to blow enemies off their feet in all directions
+
 Super = Summon a tornado. The power and duration of it depends on how long you hold both buttons. Duration is 1:1 and lasts for as long as you hold the buttons. It is semi-directional as you can nudge it in a direction but it randomly goes where it wants slowly in that direction. Buildings are immediately destroyed and units have a 50% chance of dying when touched.
 
 4. Lightning
 Description = The power to electrocute enemies and conjure storms
+
 Left click = Click, drag, release. Throw lighting bolts that explode into burst of lightning on impact killing all it touches.
+
 Right click = Drag and hold. Electrocute enemies
+
 Super = Conjure a hurricane. Last as long as you hold it for. Similar to tornado it is directional but moves slowly and randomly in that direction. Randomly blows enemies back the direction it was sent and also summons random lightning strikes that works the same as the left click.
 
 5. Stone
 Description = Make stone, dig earth, or throw boulders!
-Left click = Click and hold. Make stone fortifications that stops enemies and fortifies a position. Heals stone made structures. 
+
+Left click = Click and hold. Make stone fortifications that stops enemies and fortifies a position. Heals stone made structures.
+
 Right click = Click and hold. Makes a unique terrain, ditch. Dig ditches, moats, etc. Can be filled with water, lava, or filled back in with left click. Lava is made by casting fire right click on ditches and holding for 3 or more seconds. The whole ditch will gradually fill slowly over time. Units move fine in an empty ditch but vehicles/war machines suffer a -50% movement debuff.
+
 Super = Conjure up a boulder. Let go of left click and hold right to drag and release in a direction to roll it across terrain to smash enemy lines, fortifications, buildings, etc. Does good damage to walls and gates. Let go of right click and hold left and drag and release to throw the boulder in a direction. Leaves a moderate sized crater destroying wherever it lands. If it hits a wall or gate does significant damage.
 
 6. Tremor
 Description = Shake the earth and cause absolute chaos
+
 Left click = Click drag and release. Sends a directional tremor that travels a small distance of 1-2 seconds. Destroys buildings and fortifications.
+
 Right click = Click drag and release. Directionally splits the earth swallowing any unit even friendly that touches it. Destroys buildings and fortifications. Last for 2 seconds before slowly dissolving/closing.
+
 Super = Cause a massive earthquake. Send a directional earthquake that shoots tremors off in random directions and similarly randomly splits the earth open all over. Devastating for enemy infrastructure. Does massive damage to walls and gates if it hits.
 
 7. Meteor
 Description = Send death and chaos from above
+
 Left click = Launches a big meteor at the point of the click. Can also click drag and release and throw a "target" which a meteor will come down and crash in that spot. Meteor impacts work like boulders. They leave a crater and kill all in the impact site. They also act like wind where it gusts all units away and also leaves fire behind in the crater for 3 seconds before going out. Meteor shave a cooldown effect where the more you cast back to back the cost multiplies x2. It resets back to normal after 30 seconds of not casting.
+
 Right click = Similar to left click except it does a meteor shower of 5 very small meteors. Still leaves an impact but is less dramatic and is like a "shotgun blast" version.
+
 Super = The ultimate natural disaster. This requires significant mana and can kill your own army if not careful. Summon a borderline apocalyptic massive meteor that obliterates a major portion of the battlefield. The impact kills everything at ground zero and nearby within a radius. There's a radius outside that radius that causes wind gusts that send units flying backwards with a 50% chance to die. Followed by that, on impact, a wall of fire similar to the fire super attack in all directions around the impact. Wall of fire lasts 3-5 seconds. Walls and gates are instantly destroyed no matter the level if in the impact radius. They are severely damage if within the wind blast radius. It is directional but moves very slowly in the direction you suggested. It can land far into the suggested direction or barely move at all. That's the risk. Better make sure you drag and release hard. Comes in very slowly. You can push it using the wind spell. Additionally has a 50% to trigger an earthquake in any direction of the impact that lasts 5-10 seconds. Fires left behind last up to 30 seconds and random lava pools in the crater last up to 1 minute before dissolving.
 
 8. Regrowth
 Description = The power of creation and healing
+
 Left click = Click and hold. Conjure forests. Cast on existing forests to have a 5% chance to spawn a permanent friendly Ent.
+
 Right click = Click and hold. Heal units that have health bars. Heals wooden made structures.
+
 Super = Click and hold. Resurrects a small random portion of deaths from your army at the site of where you clicked. Hold down to increase the radius and the number of soldiers. A randomly selection of unit types is picked and cannot be determined. Click hold and drag to create a wall of thorns that kills enemy units on impact. Death chance varies on enemy unit type. Giants and fire destroy thorns easy and fire catches on it.
 
 9. Cosmic
 Description = Cosmic death suited for a god
+
 Left click = Scorch. Click and drag. Doesn't directly hurt units but scorches the land leaving fire behind that lasts for 3-5 seconds. If held in one spot it melts rock and creates a pool of lava in the spot for 30 seconds. This can also be used to boil rivers and streams and create a passing in that spot.
+
 Right click = Click and drag a sun beam that kill anything it touches like ants under a magnifying glass!
+
 Super = Judgement. Consumes max mana. One click anywhere, doesn't matter. Obliterates the entire battlefield causing a complete borderline reset. A massive sun beam penetrates deep into the earth in the center of the battlefield sending waves of fire both left and right across the entire map. These waves of fire are not like the fire super, this one leaves behind random lava pools and piles of fire that last up to 2 minutes. A barren hellish landscape is left in its wake. Additionally, earthquakes travel with the waves of fire. Survival is almost not guaranteed but civilization can make a come back if lucky.
 
 10. Elemental Buff
 Description = Opens an elemental wheel on left click. Each element provides a unique buff to units
+
 Left click = Open element selection wheel
+
 Right click = Cast the spell in selected radius. Either click once or hold and move.
+
 Super = None. No Right and left click functionality.
 
 - Fire Buff = Increase damage done (kills the next 3 equal or less powerful units instantly)
