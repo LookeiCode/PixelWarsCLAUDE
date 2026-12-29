@@ -854,6 +854,208 @@ Special weapon:
 
 TBD in V2
 
-Spreads rapidly with disposable units. Overwhelms the enemies with numbers. Revies dead enemies to join their ranks. Spreads like a plague. Able to use mostly all units in the game but as a zombified version. However they roam aimlessly relying on luck to clash their targets.
+Spreads rapidly with disposable units. Overwhelms the enemies with numbers. Revives dead enemies to join their ranks. Spreads like a plague. Able to use mostly all units in the game but as a zombified version. However they roam aimlessly relying on luck to clash their targets.
 
 Special weapon:
+
+## MAGIC AND SPELLS:
+
+There are 3 schools of magic with their own range of spells
+
+1. Elemental
+2. Manipulation
+3. Unholy
+
+**Destruction**
+
+Elemental magic is all about destroying things and causing chaos on the battlefield or fortifying and healing your army.
+
+1. Fire
+Description = Throws a destructive fireball or douses an area in fire
+Left click = Click, drag, and release to throw a fireball which explode on impact leaving scattered fire behind for a few seconds.
+Right click = Click and hold to douse an area in fire which stays behind for 1-2 seconds.
+Super = The longer you hold the longer the wall and distance it can travel. It is a directional wall of fire. Indicated with an arrow the direction you want to send it. Consumes and destroys anything in its path except walls but can do exceptional damage to wooden gates and walls. For each second you hold is how long it lasts traveling across the battlefield. For each second you hold is how long it lasts traveling across the battlefield.
+(Click and hold then move the mouse in the direction you want to send it)
+
+2. Water
+Description = Can be used for destructive or good purposes
+Left click = Click and hold to pour water. Can be used to put fires out, counter fire spells, or water forests causing them to grow outward. If you water them a lot it turns into dense forest.
+Right click = Ice. Click and hold. Temporarily freeze water terrain for 1 minute. Can also be used to freeze enemy units.
+Super = Creates a directional wall of water. The long you hold the bigger the wall and thickness of it. Pushes units back and destroys buildings. If you hold for 10 seconds or more it becomes a tsunami and 1 shots any unit and building in its path. For each second you hold is how long it lasts traveling across the battlefield. Does no damage to gates and walls though.
+(Click and hold then move the mouse in the direction you want to send it)
+
+3. Wind
+Description = Blast units and buildings with destructive wind gusts
+Left click = A directional gust that you "place" and that blows enemies back for 3 seconds
+Right click = Click and hold to blow enemies off their feet in all directions
+Super = Summon a tornado. The power and duration of it depends on how long you hold both buttons. Duration is 1:1 and lasts for as long as you hold the buttons. It is semi-directional as you can nudge it in a direction but it randomly goes where it wants slowly in that direction. Buildings are immediately destroyed and units have a 50% chance of dying when touched.
+
+4. Lightning
+Description = The power to electrocute enemies and conjure storms
+Left click = Click, drag, release. Throw lighting bolts that explode into burst of lightning on impact killing all it touches.
+Right click = Drag and hold. Electrocute enemies
+Super = Conjure a hurricane. Last as long as you hold it for. Similar to tornado it is directional but moves slowly and randomly in that direction. Randomly blows enemies back the direction it was sent and also summons random lightning strikes that works the same as the left click.
+
+5. Stone
+Description = Make stone, dig earth, or throw boulders!
+Left click = Click and hold. Make stone fortifications that stops enemies and fortifies a position. 
+Right click = Click and hold. Makes a unique terrain, ditch. Dig ditches, moats, etc. Can be filled with water, lava, or filled back in with left click. Lava is made by casting fire right click on ditches and holding for 3 or more seconds. The whole ditch will gradually fill slowly over time. Units move fine in an empty ditch but vehicles/war machines suffer a -50% movement debuff.
+Super = Conjure up a boulder. Let go of left click and hold right to drag and release in a direction to roll it across terrain to smash enemy lines, fortifications, buildings, etc. Does good damage to walls and gates. Let go of right click and hold left and drag and release to throw the boulder in a direction. Leaves a moderate sized crater destroying wherever it lands. If it hits a wall or gate does significant damage.
+
+6. Tremor
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+7. Meteor
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+8. Regrowth
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+9. Cosmic
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+10. Elemental Buff
+Description = Opens an elemental wheel on left click. Each element provides a unique buff to units
+Left click = Open element selection wheel
+Right click = Cast the spell in selected radius. Either click once or hold and move.
+Super = None. No Right and left click functionality.
+
+- Fire Buff = Increase damage done (kills the next 3 equal or less powerful units instantly)
+- Water Buff = Clashes push enemies very far away instead of a little. Lasts 10 seconds.
+- Earth Buff = Gives stone armor. Whenever a unit would've died it instead sheds the armor and lives. Lasts 10 seconds.
+- Wind Buff = Increase fire rate of all war machines and archers. Lasts 10 seconds.
+- Lightning Buff = Increase movement speed and when unit kills an enemy it has a 5% chance to kill an additional enemy nearby. Lasts 10 seconds.
+- Life Buff = When a unit dies it resurrects. If a life buffed unit is in radius of an ally that died, that ally is resurrected and the life buff is consumed. Lasts 10 seconds.
+
+**Manipulation**
+
+1. Possess
+Description = Possesses enemy units to fight for you for 5 seconds.
+Left click = Click and hold. Radius increases the longer you hold at a single point.
+Right click = Click and drag. Radius is defined by how big you set it.
+Super = Click, drag, and release to throw "possession bombs" into the enemy lines. The bombs are a set small size.
+
+2. Teleport
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+3. Confuse
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+4. Mirror Image
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+5. Telekinesis
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+6. Inspire
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+7. Calm
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+**Unholy**
+
+1. Raise Dead
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+2. Summon Demon
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+3. Drain Life
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+4. Spectral Knights
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+5. Shadowbolt
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+6. Demonic Armor
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+7. Skeletal Charge
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+8. Conjure Bone
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+9. Summon Giant
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+10. Sacrifice
+Description = 
+Left click = 
+Right click = 
+Super = 
+
+**Casting Mechanics**
+
+Each spell can be charged for greater effects but consumes more prayer/soul power
+
+Left click =  Mode 1 of the spell. Usually a 1 click or a drag and release mechanic.
+              (Consumes power in a burst)
+Right click = Mode 2 of the spell. Usually a click and hold mechanic.
+              (Consumes power for as long as you hold)
+Hold left + right click = The super version of the spell. Hold to charge it up. The more power you use the stronger the spell will be.
+
+**Prayer and Soul Power**
+
+
+**Influence and Territory**
